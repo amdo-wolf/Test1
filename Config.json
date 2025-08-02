@@ -1,0 +1,45 @@
+{
+    "PROXY_HOST" : "131.175.12.65",
+    "PROXY_PORT" : "8080",
+    "PROXY_USER" : "10578497",
+    "PROXY_PASS" : "gOgjZv2f",
+    
+
+    "number_of_articles_to_scrap":3,
+
+    "number_of_search_articles_to_scrap":20,
+    "new_version_button":".button_22a225",
+    "Articles_search_CSS":".Title-module__Wxm6C>h3>a",
+    "Articles_search_CSS2":"a.ddmDocTitle",
+    "Articles_search_selectmenu_CSS":"select.Select-module__vDMww",
+    "Articles_search_selectmenu_CSS2":"span.ui-selectmenu-icon",
+    "Articles_search_page_item_show2":"div#ui-id-4",
+    "URLTXT_search":"urls-search.txt",
+    "Articles_search_close_guide":"#pendo-close-guide-2e51a252",
+    "Articles_search_page_item":"ul.Stack-module__tT3r4.Stack-module__Y4rmW li",
+    
+    "AuthorInfoBtn_CSS":"#AuthorHeader__showAllAuthorInfo",
+    "author_information_close_CSS" : "div>div>div>div>header>div",
+    "Affiliation_CSS":".AuthorAffiliationHistory-module__nvGO5",
+    "Articles_CSS":"ul.Stack-module__tT3r4:nth-child(4) > li",
+    "Documents_Citations_HIndex_CSS":".MetricSection-module__s8lWB > div:nth-child(1)",   
+    "Author_Name_CSS":"h1 strong", 
+
+    "Next_CSS":".Paginator-module__ecV__ nav li",
+    "Author2URL_CSS":".Flyout-module__TXaE4 > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > a:nth-child(1)",
+    "Authors_Of_Article_CSS":"ul.DocumentHeader-module__LpsWx li",
+    "ArticleTitle_CSS":"h2>span",
+    "Journal_CSS":"strong.Typography-module__lVnit > em:nth-child(1)",
+    "PublishDate_CSS":".PublicationInformationBar-module__mhocT span" , 
+    "show_additional_authors_CSS":"button#show-additional-authors-button",
+   
+    "Close_Detail_Btn_CSS":"div>div>div>div>header>div",
+
+    "BrowserTitleToHide":"Scopus9355124619",
+    "BrowserHide": false,
+    "URLTXT":"urls.txt",
+    "TimeOut":20,
+    "sleep_time":1,
+    "TryNum":4,
+    "debug": false
+}
